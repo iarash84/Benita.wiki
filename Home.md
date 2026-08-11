@@ -1,4 +1,5 @@
-Welcome to the Benita wiki!
+<div dir="rtl" align="right">
+
 # معماری و راهنمای توسعهٔ Benita
 
 <p align="center">
@@ -285,3 +286,5 @@ Interpreter و Code Generator دو مصرف‌کنندهٔ یک AST هستند. 
 - [گرامر زبان](https://github.com/iarash84/Benita/blob/main/docs/Grammar.txt)
 - [برنامه‌های نمونه](https://github.com/iarash84/Benita/tree/main/Examples)
 - [مخزن Benita در GitHub](https://github.com/iarash84/Benita)
+
+</div>
